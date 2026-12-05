@@ -1,0 +1,9 @@
+{
+  "birthDate": "2000-01-01",
+  "expectedYears": 85,
+  "orientation": "landscape",
+  "showCaption": true,
+  "showDecadeLabels": true,
+  "width": 1920,
+  "height": 1080
+}
